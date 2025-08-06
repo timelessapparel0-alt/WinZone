@@ -1,0 +1,8 @@
+<resources>
+    <style name="TextAppearance.CasinoHeader">
+        <item name="android:fontFamily">@font/casino_font</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/casino_gold</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

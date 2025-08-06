@@ -1,0 +1,2040 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.0.2" type="incidents">
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Select Token Amount&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_buy_tokens.xml"
+            line="15"
+            column="9"
+            startOffset="511"
+            endLine="15"
+            endColumn="43"
+            endOffset="545"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Buy Tokens&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_buy_tokens.xml"
+            line="30"
+            column="9"
+            startOffset="1000"
+            endLine="30"
+            endColumn="34"
+            endOffset="1025"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Loading...&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_fast_tap.xml"
+            line="5"
+            column="43"
+            startOffset="254"
+            endLine="5"
+            endColumn="68"
+            endOffset="279"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Taps: 0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_fast_tap.xml"
+            line="6"
+            column="44"
+            startOffset="326"
+            endLine="6"
+            endColumn="66"
+            endOffset="348"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;TAP&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_fast_tap.xml"
+            line="7"
+            column="41"
+            startOffset="392"
+            endLine="7"
+            endColumn="59"
+            endOffset="410"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;3&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_fast_tap_game.xml"
+            line="14"
+            column="9"
+            startOffset="474"
+            endLine="14"
+            endColumn="25"
+            endOffset="490"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Score: 0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_fast_tap_game.xml"
+            line="23"
+            column="9"
+            startOffset="765"
+            endLine="23"
+            endColumn="32"
+            endOffset="788"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;TAP!&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_fast_tap_game.xml"
+            line="32"
+            column="9"
+            startOffset="1045"
+            endLine="32"
+            endColumn="28"
+            endOffset="1064"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Start Fast Tap Game&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_fast_tap_lobby.xml"
+            line="13"
+            column="9"
+            startOffset="437"
+            endLine="13"
+            endColumn="43"
+            endOffset="471"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;You tapped X times!&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_fast_tap_result.xml"
+            line="4"
+            column="44"
+            startOffset="235"
+            endLine="4"
+            endColumn="78"
+            endOffset="269"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Matching opponent...&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_fasttap_game.xml"
+            line="11"
+            column="9"
+            startOffset="347"
+            endLine="11"
+            endColumn="44"
+            endOffset="382"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Waiting...&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_fasttap_game.xml"
+            line="17"
+            column="9"
+            startOffset="524"
+            endLine="17"
+            endColumn="34"
+            endOffset="549"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Taps: 0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_fasttap_game.xml"
+            line="24"
+            column="9"
+            startOffset="723"
+            endLine="24"
+            endColumn="31"
+            endOffset="745"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;TAP&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_fasttap_game.xml"
+            line="30"
+            column="9"
+            startOffset="881"
+            endLine="30"
+            endColumn="27"
+            endOffset="899"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Select Entry Fee&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_fasttap_lobby.xml"
+            line="10"
+            column="9"
+            startOffset="308"
+            endLine="10"
+            endColumn="40"
+            endOffset="339"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Result&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_fasttap_result.xml"
+            line="12"
+            column="9"
+            startOffset="350"
+            endLine="12"
+            endColumn="30"
+            endOffset="371"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Play Again&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_fasttap_result.xml"
+            line="19"
+            column="9"
+            startOffset="546"
+            endLine="19"
+            endColumn="34"
+            endOffset="571"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Go to Home&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_fasttap_result.xml"
+            line="26"
+            column="9"
+            startOffset="758"
+            endLine="26"
+            endColumn="34"
+            endOffset="783"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Play Fast Tap&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_game_menu.xml"
+            line="15"
+            column="9"
+            startOffset="502"
+            endLine="15"
+            endColumn="37"
+            endOffset="530"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Play Spinner&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_game_menu.xml"
+            line="24"
+            column="9"
+            startOffset="801"
+            endLine="24"
+            endColumn="36"
+            endOffset="828"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Back&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_game_menu.xml"
+            line="33"
+            column="9"
+            startOffset="1096"
+            endLine="33"
+            endColumn="28"
+            endOffset="1115"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Welcome to WinZone&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_home.xml"
+            line="18"
+            column="13"
+            startOffset="633"
+            endLine="18"
+            endColumn="46"
+            endOffset="666"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Fast Tap Game&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_home.xml"
+            line="28"
+            column="13"
+            startOffset="999"
+            endLine="28"
+            endColumn="41"
+            endOffset="1027"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Spinner Game&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_home.xml"
+            line="37"
+            column="13"
+            startOffset="1348"
+            endLine="37"
+            endColumn="40"
+            endOffset="1375"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Wallet&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_home.xml"
+            line="46"
+            column="13"
+            startOffset="1695"
+            endLine="46"
+            endColumn="34"
+            endOffset="1716"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Token Generator&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_home.xml"
+            line="55"
+            column="13"
+            startOffset="2044"
+            endLine="55"
+            endColumn="43"
+            endOffset="2074"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Welcome to WinZone&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_login.xml"
+            line="17"
+            column="9"
+            startOffset="587"
+            endLine="17"
+            endColumn="42"
+            endOffset="620"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Login with Phone&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_login.xml"
+            line="26"
+            column="9"
+            startOffset="892"
+            endLine="26"
+            endColumn="40"
+            endOffset="923"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Don&apos;t have an account? Sign Up&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_login.xml"
+            line="35"
+            column="9"
+            startOffset="1196"
+            endLine="35"
+            endColumn="54"
+            endOffset="1241"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Login&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="13"
+            column="9"
+            startOffset="433"
+            endLine="13"
+            endColumn="29"
+            endOffset="453"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Sign Up&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="19"
+            column="9"
+            startOffset="606"
+            endLine="19"
+            endColumn="31"
+            endOffset="628"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Enter OTP&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_otp.xml"
+            line="17"
+            column="9"
+            startOffset="594"
+            endLine="17"
+            endColumn="33"
+            endOffset="618"/>
+    </incident>
+
+    <incident
+        id="Autofill"
+        severity="warning"
+        message="Missing `autofillHints` attribute">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set autofillHints"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="autofillHints"
+                value=""
+                dot="0"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAutofill=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAutofill"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_otp.xml"
+            line="22"
+            column="6"
+            startOffset="739"
+            endLine="22"
+            endColumn="14"
+            endOffset="747"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;6-digit OTP&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_otp.xml"
+            line="26"
+            column="9"
+            startOffset="883"
+            endLine="26"
+            endColumn="35"
+            endOffset="909"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Verify OTP&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_otp.xml"
+            line="36"
+            column="9"
+            startOffset="1206"
+            endLine="36"
+            endColumn="34"
+            endOffset="1231"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Enter OTP&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_otp_verification.xml"
+            line="17"
+            column="9"
+            startOffset="618"
+            endLine="17"
+            endColumn="33"
+            endOffset="642"/>
+    </incident>
+
+    <incident
+        id="Autofill"
+        severity="warning"
+        message="Missing `autofillHints` attribute">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set autofillHints"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="autofillHints"
+                value=""
+                dot="0"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAutofill=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAutofill"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_otp_verification.xml"
+            line="22"
+            column="6"
+            startOffset="763"
+            endLine="22"
+            endColumn="14"
+            endOffset="771"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Enter 6-digit OTP&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_otp_verification.xml"
+            line="26"
+            column="9"
+            startOffset="907"
+            endLine="26"
+            endColumn="41"
+            endOffset="939"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Verify&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_otp_verification.xml"
+            line="36"
+            column="9"
+            startOffset="1233"
+            endLine="36"
+            endColumn="30"
+            endOffset="1254"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Phone Login&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_phone_login.xml"
+            line="17"
+            column="9"
+            startOffset="615"
+            endLine="17"
+            endColumn="35"
+            endOffset="641"/>
+    </incident>
+
+    <incident
+        id="Autofill"
+        severity="warning"
+        message="Missing `autofillHints` attribute">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set autofillHints"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="autofillHints"
+                value=""
+                dot="0"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAutofill=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAutofill"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_phone_login.xml"
+            line="22"
+            column="6"
+            startOffset="762"
+            endLine="22"
+            endColumn="14"
+            endOffset="770"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Enter 10-digit phone number&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_phone_login.xml"
+            line="26"
+            column="9"
+            startOffset="908"
+            endLine="26"
+            endColumn="51"
+            endOffset="950"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Send OTP&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_phone_login.xml"
+            line="36"
+            column="9"
+            startOffset="1245"
+            endLine="36"
+            endColumn="32"
+            endOffset="1268"/>
+    </incident>
+
+    <incident
+        id="TextFields"
+        severity="warning"
+        message="This text field does not specify an `inputType`">
+        <fix-attribute
+            description="Set inputType"
+            namespace="http://schemas.android.com/apk/res/android"
+            attribute="inputType"
+            value="TODO"
+            dot="4"
+            mark="0"/>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_signup.xml"
+            line="10"
+            column="6"
+            startOffset="326"
+            endLine="10"
+            endColumn="14"
+            endOffset="334"/>
+    </incident>
+
+    <incident
+        id="Autofill"
+        severity="warning"
+        message="Missing `autofillHints` attribute">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set autofillHints"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="autofillHints"
+                value=""
+                dot="0"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAutofill=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAutofill"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_signup.xml"
+            line="10"
+            column="6"
+            startOffset="326"
+            endLine="10"
+            endColumn="14"
+            endOffset="334"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Enter name&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_signup.xml"
+            line="14"
+            column="9"
+            startOffset="471"
+            endLine="14"
+            endColumn="34"
+            endOffset="496"/>
+    </incident>
+
+    <incident
+        id="Autofill"
+        severity="warning"
+        message="Missing `autofillHints` attribute">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set autofillHints"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="autofillHints"
+                value=""
+                dot="0"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAutofill=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAutofill"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_signup.xml"
+            line="16"
+            column="6"
+            startOffset="506"
+            endLine="16"
+            endColumn="14"
+            endOffset="514"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Enter phone number&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_signup.xml"
+            line="20"
+            column="9"
+            startOffset="652"
+            endLine="20"
+            endColumn="42"
+            endOffset="685"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Sign Up&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_signup.xml"
+            line="27"
+            column="9"
+            startOffset="872"
+            endLine="27"
+            endColumn="31"
+            endOffset="894"/>
+    </incident>
+
+    <incident
+        id="ContentDescription"
+        severity="warning"
+        message="Missing `contentDescription` attribute on image">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set contentDescription"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="contentDescription"
+                value="TODO"
+                dot="4"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAccessibility=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAccessibility"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_spinner_game.xml"
+            line="10"
+            column="6"
+            startOffset="356"
+            endLine="10"
+            endColumn="15"
+            endOffset="365"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Spin&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_spinner_game.xml"
+            line="23"
+            column="9"
+            startOffset="788"
+            endLine="23"
+            endColumn="28"
+            endOffset="807"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Result: &quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_spinner_game.xml"
+            line="35"
+            column="9"
+            startOffset="1223"
+            endLine="35"
+            endColumn="32"
+            endOffset="1246"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Wallet: 0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_spinner_game.xml"
+            line="47"
+            column="9"
+            startOffset="1644"
+            endLine="47"
+            endColumn="33"
+            endOffset="1668"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Entry Fee: 10&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_spinner_game.xml"
+            line="59"
+            column="9"
+            startOffset="2069"
+            endLine="59"
+            endColumn="37"
+            endOffset="2097"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Tokens: 0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_token_generator.xml"
+            line="14"
+            column="9"
+            startOffset="471"
+            endLine="14"
+            endColumn="33"
+            endOffset="495"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Watch Ad for Tokens&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_token_generator.xml"
+            line="23"
+            column="9"
+            startOffset="770"
+            endLine="23"
+            endColumn="43"
+            endOffset="804"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Tokens: 0&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_wallet.xml"
+            line="7"
+            column="54"
+            startOffset="403"
+            endLine="7"
+            endColumn="78"
+            endOffset="427"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Get Tokens&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_wallet.xml"
+            line="9"
+            column="47"
+            startOffset="561"
+            endLine="9"
+            endColumn="72"
+            endOffset="586"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Withdraw Tokens&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_withdraw.xml"
+            line="19"
+            column="13"
+            startOffset="653"
+            endLine="19"
+            endColumn="43"
+            endOffset="683"/>
+    </incident>
+
+    <incident
+        id="Autofill"
+        severity="warning"
+        message="Missing `autofillHints` attribute">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set autofillHints"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="autofillHints"
+                value=""
+                dot="0"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAutofill=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAutofill"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_withdraw.xml"
+            line="25"
+            column="10"
+            startOffset="857"
+            endLine="25"
+            endColumn="18"
+            endOffset="865"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Enter amount to withdraw&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_withdraw.xml"
+            line="29"
+            column="13"
+            startOffset="1028"
+            endLine="29"
+            endColumn="52"
+            endOffset="1067"/>
+    </incident>
+
+    <incident
+        id="Autofill"
+        severity="warning"
+        message="Missing `autofillHints` attribute">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set autofillHints"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="autofillHints"
+                value=""
+                dot="0"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAutofill=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAutofill"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_withdraw.xml"
+            line="33"
+            column="10"
+            startOffset="1167"
+            endLine="33"
+            endColumn="18"
+            endOffset="1175"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Enter UPI ID&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_withdraw.xml"
+            line="37"
+            column="13"
+            startOffset="1329"
+            endLine="37"
+            endColumn="40"
+            endOffset="1356"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Request Withdrawal&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_withdraw.xml"
+            line="45"
+            column="13"
+            startOffset="1627"
+            endLine="45"
+            endColumn="46"
+            endOffset="1660"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;You Win!&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_fast_tap_result.xml"
+            line="15"
+            column="9"
+            startOffset="534"
+            endLine="15"
+            endColumn="32"
+            endOffset="557"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;You tapped 82 times!&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_fast_tap_result.xml"
+            line="25"
+            column="9"
+            startOffset="861"
+            endLine="25"
+            endColumn="44"
+            endOffset="896"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Opponent tapped 76 times&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_fast_tap_result.xml"
+            line="34"
+            column="9"
+            startOffset="1183"
+            endLine="34"
+            endColumn="48"
+            endOffset="1222"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Continue&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_fast_tap_result.xml"
+            line="43"
+            column="9"
+            startOffset="1499"
+            endLine="43"
+            endColumn="32"
+            endOffset="1522"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Finding an opponent...&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_matchmaking.xml"
+            line="22"
+            column="9"
+            startOffset="770"
+            endLine="22"
+            endColumn="46"
+            endOffset="807"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Estimated wait: 5s&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_matchmaking.xml"
+            line="32"
+            column="9"
+            startOffset="1116"
+            endLine="32"
+            endColumn="42"
+            endOffset="1149"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Choose Entry Fee&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_spinner_entry.xml"
+            line="15"
+            column="9"
+            startOffset="528"
+            endLine="15"
+            endColumn="40"
+            endOffset="559"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;10&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_spinner_entry.xml"
+            line="35"
+            column="13"
+            startOffset="1207"
+            endLine="35"
+            endColumn="30"
+            endOffset="1224"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;100&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_spinner_entry.xml"
+            line="40"
+            column="13"
+            startOffset="1341"
+            endLine="40"
+            endColumn="31"
+            endOffset="1359"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;500&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_spinner_entry.xml"
+            line="45"
+            column="13"
+            startOffset="1476"
+            endLine="45"
+            endColumn="31"
+            endOffset="1494"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;1000&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_spinner_entry.xml"
+            line="50"
+            column="13"
+            startOffset="1612"
+            endLine="50"
+            endColumn="32"
+            endOffset="1631"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;5000&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_spinner_entry.xml"
+            line="55"
+            column="13"
+            startOffset="1749"
+            endLine="55"
+            endColumn="32"
+            endOffset="1768"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;10000&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_spinner_entry.xml"
+            line="60"
+            column="13"
+            startOffset="1887"
+            endLine="60"
+            endColumn="33"
+            endOffset="1907"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Cancel&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_spinner_entry.xml"
+            line="67"
+            column="9"
+            startOffset="2080"
+            endLine="67"
+            endColumn="30"
+            endOffset="2101"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;You Won!&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_spinner_result.xml"
+            line="15"
+            column="9"
+            startOffset="530"
+            endLine="15"
+            endColumn="32"
+            endOffset="553"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;500 Tokens&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_spinner_result.xml"
+            line="26"
+            column="9"
+            startOffset="901"
+            endLine="26"
+            endColumn="34"
+            endOffset="926"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Close&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_spinner_result.xml"
+            line="36"
+            column="9"
+            startOffset="1231"
+            endLine="36"
+            endColumn="29"
+            endOffset="1251"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Success icon&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_token_purchase_success.xml"
+            line="19"
+            column="9"
+            startOffset="671"
+            endLine="19"
+            endColumn="50"
+            endOffset="712"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Purchase Successful!&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_token_purchase_success.xml"
+            line="25"
+            column="9"
+            startOffset="870"
+            endLine="25"
+            endColumn="44"
+            endOffset="905"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Your tokens have been added to your wallet.&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_token_purchase_success.xml"
+            line="35"
+            column="9"
+            startOffset="1211"
+            endLine="35"
+            endColumn="67"
+            endOffset="1269"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;Close&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_token_purchase_success.xml"
+            line="45"
+            column="9"
+            startOffset="1563"
+            endLine="45"
+            endColumn="29"
+            endOffset="1583"/>
+    </incident>
+
+    <incident
+        id="ContentDescription"
+        severity="warning"
+        message="Missing `contentDescription` attribute on image">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set contentDescription"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="contentDescription"
+                value="TODO"
+                dot="4"
+                mark="0"/>
+            <fix-attribute
+                description="Set importantForAccessibility=&quot;no&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="importantForAccessibility"
+                value="no"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_watch_ad.xml"
+            line="12"
+            column="6"
+            startOffset="438"
+            endLine="12"
+            endColumn="15"
+            endOffset="447"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;+10 Tokens Earned!&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_watch_ad.xml"
+            line="21"
+            column="9"
+            startOffset="719"
+            endLine="21"
+            endColumn="42"
+            endOffset="752"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;OK&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/dialog_watch_ad.xml"
+            line="30"
+            column="9"
+            startOffset="1020"
+            endLine="30"
+            endColumn="26"
+            endOffset="1037"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;🎁 Watch Ad – Get Tokens&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/layout_watch_ad_button.xml"
+            line="13"
+            column="9"
+            startOffset="434"
+            endLine="13"
+            endColumn="48"
+            endOffset="473"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/FastTapGameActivity.java"
+            line="47"
+            column="34"
+            startOffset="1505"
+            endLine="47"
+            endColumn="51"
+            endOffset="1522"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/FastTapGameActivity.java"
+            line="47"
+            column="34"
+            startOffset="1505"
+            endLine="47"
+            endColumn="43"
+            endOffset="1514"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/FastTapGameActivity.java"
+            line="56"
+            column="26"
+            startOffset="1737"
+            endLine="56"
+            endColumn="36"
+            endOffset="1747"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/FastTapGameActivity.java"
+            line="57"
+            column="30"
+            startOffset="1779"
+            endLine="57"
+            endColumn="40"
+            endOffset="1789"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/FastTapGameActivity.java"
+            line="65"
+            column="38"
+            startOffset="2025"
+            endLine="65"
+            endColumn="57"
+            endOffset="2044"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/FastTapGameActivity.java"
+            line="65"
+            column="38"
+            startOffset="2025"
+            endLine="65"
+            endColumn="46"
+            endOffset="2033"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/FastTapGameActivity.java"
+            line="72"
+            column="38"
+            startOffset="2278"
+            endLine="72"
+            endColumn="50"
+            endOffset="2290"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/SpinnerGameActivity.java"
+            line="58"
+            column="47"
+            startOffset="2036"
+            endLine="58"
+            endColumn="73"
+            endOffset="2062"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/SpinnerGameActivity.java"
+            line="58"
+            column="47"
+            startOffset="2036"
+            endLine="58"
+            endColumn="57"
+            endOffset="2046"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/SpinnerGameActivity.java"
+            line="76"
+            column="39"
+            startOffset="2628"
+            endLine="76"
+            endColumn="65"
+            endOffset="2654"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/SpinnerGameActivity.java"
+            line="76"
+            column="39"
+            startOffset="2628"
+            endLine="76"
+            endColumn="49"
+            endOffset="2638"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/SpinnerGameActivity.java"
+            line="85"
+            column="40"
+            startOffset="3021"
+            endLine="85"
+            endColumn="71"
+            endOffset="3052"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/SpinnerGameActivity.java"
+            line="85"
+            column="40"
+            startOffset="3021"
+            endLine="85"
+            endColumn="50"
+            endOffset="3031"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/SpinnerGameActivity.java"
+            line="85"
+            column="62"
+            startOffset="3043"
+            endLine="85"
+            endColumn="71"
+            endOffset="3052"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/SpinnerGameActivity.java"
+            line="90"
+            column="43"
+            startOffset="3247"
+            endLine="90"
+            endColumn="69"
+            endOffset="3273"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/SpinnerGameActivity.java"
+            line="90"
+            column="43"
+            startOffset="3247"
+            endLine="90"
+            endColumn="53"
+            endOffset="3257"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/TokenGeneratorActivity.java"
+            line="53"
+            column="39"
+            startOffset="1884"
+            endLine="53"
+            endColumn="58"
+            endOffset="1903"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/TokenGeneratorActivity.java"
+            line="53"
+            column="39"
+            startOffset="1884"
+            endLine="53"
+            endColumn="49"
+            endOffset="1894"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/WalletActivity.java"
+            line="38"
+            column="50"
+            startOffset="1373"
+            endLine="38"
+            endColumn="69"
+            endOffset="1392"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/WalletActivity.java"
+            line="38"
+            column="50"
+            startOffset="1373"
+            endLine="38"
+            endColumn="60"
+            endOffset="1383"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/WalletActivity.java"
+            line="40"
+            column="50"
+            startOffset="1473"
+            endLine="40"
+            endColumn="61"
+            endOffset="1484"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*sourceProvider*0*javaDir*0}/com/winzone/app/WalletActivity.java"
+            line="47"
+            column="38"
+            startOffset="1732"
+            endLine="47"
+            endColumn="59"
+            endOffset="1753"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.core:core-ktx than 1.12.0 is available: 1.16.0">
+        <fix-replace
+            description="Change to 1.16.0"
+            family="Update versions"
+            oldString="1.12.0"
+            replacement="1.16.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="34"
+            column="20"
+            startOffset="683"
+            endLine="34"
+            endColumn="51"
+            endOffset="714"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.appcompat:appcompat than 1.6.1 is available: 1.7.1">
+        <fix-replace
+            description="Change to 1.7.1"
+            family="Update versions"
+            oldString="1.6.1"
+            replacement="1.7.1"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="35"
+            column="20"
+            startOffset="734"
+            endLine="35"
+            endColumn="56"
+            endOffset="770"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.android.material:material than 1.11.0 is available: 1.12.0">
+        <fix-replace
+            description="Change to 1.12.0"
+            family="Update versions"
+            oldString="1.11.0"
+            replacement="1.12.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="36"
+            column="20"
+            startOffset="790"
+            endLine="36"
+            endColumn="65"
+            endOffset="835"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.constraintlayout:constraintlayout than 2.1.4 is available: 2.2.1">
+        <fix-replace
+            description="Change to 2.2.1"
+            family="Update versions"
+            oldString="2.1.4"
+            replacement="2.2.1"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="37"
+            column="20"
+            startOffset="855"
+            endLine="37"
+            endColumn="70"
+            endOffset="905"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.firebase:firebase-bom than 32.7.2 is available: 34.0.0">
+        <fix-replace
+            description="Change to 34.0.0"
+            family="Update versions"
+            oldString="32.7.2"
+            replacement="34.0.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="40"
+            column="29"
+            startOffset="951"
+            endLine="40"
+            endColumn="70"
+            endOffset="992"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.android.gms:play-services-auth than 21.0.0 is available: 21.4.0">
+        <fix-replace
+            description="Change to 21.4.0"
+            family="Update versions"
+            oldString="21.0.0"
+            replacement="21.4.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="46"
+            column="20"
+            startOffset="1237"
+            endLine="46"
+            endColumn="70"
+            endOffset="1287"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.android.gms:play-services-ads than 23.0.0 is available: 24.5.0">
+        <fix-replace
+            description="Change to 24.5.0"
+            family="Update versions"
+            oldString="23.0.0"
+            replacement="24.5.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="52"
+            column="20"
+            startOffset="1434"
+            endLine="52"
+            endColumn="69"
+            endOffset="1483"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.test.ext:junit than 1.1.5 is available: 1.3.0">
+        <fix-replace
+            description="Change to 1.3.0"
+            family="Update versions"
+            oldString="1.1.5"
+            replacement="1.3.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="56"
+            column="31"
+            startOffset="1585"
+            endLine="56"
+            endColumn="62"
+            endOffset="1616"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.test.espresso:espresso-core than 3.5.1 is available: 3.7.0">
+        <fix-replace
+            description="Change to 3.7.0"
+            family="Update versions"
+            oldString="3.5.1"
+            replacement="3.7.0"/>
+        <location
+            file="${:app*projectDir}/build.gradle"
+            line="57"
+            column="31"
+            startOffset="1647"
+            endLine="57"
+            endColumn="75"
+            endOffset="1691"/>
+    </incident>
+
+    <incident
+        id="IconLocation"
+        severity="warning"
+        message="Found bitmap drawable `res/drawable/ic_watch_ad.png` in densityless folder">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/drawable/ic_watch_ad.png"/>
+    </incident>
+
+    <incident
+        id="IconLocation"
+        severity="warning"
+        message="Found bitmap drawable `res/drawable/ic_ad_reward.png` in densityless folder">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/drawable/ic_ad_reward.png"/>
+    </incident>
+
+    <incident
+        id="IconLauncherShape"
+        severity="warning"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/mipmap/ic_launcher_round.png"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `#FFFFFF` with a theme that also paints a background (inferred theme is `@style/Theme.WinZone`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_buy_tokens.xml"
+            line="9"
+            column="5"
+            startOffset="326"
+            endLine="9"
+            endColumn="33"
+            endOffset="354"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/black` with a theme that also paints a background (inferred theme is `@style/Theme.WinZone`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_fast_tap_game.xml"
+            line="5"
+            column="5"
+            startOffset="180"
+            endLine="5"
+            endColumn="38"
+            endOffset="213"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `#1E1E1E` with a theme that also paints a background (inferred theme is `@style/Theme.WinZone`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_game_menu.xml"
+            line="9"
+            column="5"
+            startOffset="325"
+            endLine="9"
+            endColumn="33"
+            endOffset="353"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/white` with a theme that also paints a background (inferred theme is `@style/Theme.WinZone`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_home.xml"
+            line="6"
+            column="5"
+            startOffset="251"
+            endLine="6"
+            endColumn="38"
+            endOffset="284"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `#121212` with a theme that also paints a background (inferred theme is `@style/Theme.WinZone`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_login.xml"
+            line="11"
+            column="5"
+            startOffset="408"
+            endLine="11"
+            endColumn="33"
+            endOffset="436"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@android:color/white` with a theme that also paints a background (inferred theme is `@style/Theme.WinZone`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_otp.xml"
+            line="9"
+            column="5"
+            startOffset="320"
+            endLine="9"
+            endColumn="46"
+            endOffset="361"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@android:color/white` with a theme that also paints a background (inferred theme is `@style/Theme.WinZone`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_otp_verification.xml"
+            line="10"
+            column="5"
+            startOffset="383"
+            endLine="10"
+            endColumn="46"
+            endOffset="424"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@android:color/white` with a theme that also paints a background (inferred theme is `@style/Theme.WinZone`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_phone_login.xml"
+            line="10"
+            column="5"
+            startOffset="378"
+            endLine="10"
+            endColumn="46"
+            endOffset="419"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/black` with a theme that also paints a background (inferred theme is `@style/Theme.WinZone`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_spinner_game.xml"
+            line="7"
+            column="5"
+            startOffset="282"
+            endLine="7"
+            endColumn="38"
+            endOffset="315"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/black` with a theme that also paints a background (inferred theme is `@style/Theme.WinZone`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_token_generator.xml"
+            line="5"
+            column="5"
+            startOffset="180"
+            endLine="5"
+            endColumn="38"
+            endOffset="213"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `#FFFFFF` with a theme that also paints a background (inferred theme is `@style/Theme.WinZone`)">
+        <location
+            file="${:app*debug*sourceProvider*0*resDir*0}/layout/activity_withdraw.xml"
+            line="7"
+            column="5"
+            startOffset="259"
+            endLine="7"
+            endColumn="33"
+            endOffset="287"/>
+    </incident>
+
+</incidents>

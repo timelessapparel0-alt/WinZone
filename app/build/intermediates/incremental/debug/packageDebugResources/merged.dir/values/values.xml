@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_dark">#121212</color>
+    <color name="background_light">#F5F5F5</color>
+    <color name="black">#000000</color>
+    <color name="card_background">#1E1E1E</color>
+    <color name="casino_gold">#FFD700</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="colorPrimary">#FFBB33</color>
+    <color name="colorPrimaryDark">#FF8800</color>
+    <color name="neon_blue">#00FFFF</color>
+    <color name="neon_blue_dark">#0D47A1</color>
+    <color name="neon_green">#39FF14</color>
+    <color name="neon_purple">#9C27B0</color>
+    <color name="neon_red">#F44336</color>
+    <color name="neon_yellow">#FFEB3B</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="spinner_background">#263238</color>
+    <color name="spinner_indicator_color">#FF4081</color>
+    <color name="spinner_segment_1">#F44336</color>
+    <color name="spinner_segment_2">#4CAF50</color>
+    <color name="spinner_segment_3">#FFEB3B</color>
+    <color name="teal_700">#018786</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AAAAAA</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="corner_radius">8dp</dimen>
+    <dimen name="padding_default">16dp</dimen>
+    <dimen name="text_large">20sp</dimen>
+    <dimen name="text_medium">16sp</dimen>
+    <dimen name="text_small">14sp</dimen>
+    <string name="admob_app_id">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="app_name">WinZone</string>
+    <string name="banner_ad_unit_id">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="gcm_defaultSenderId" translatable="false">393913973555</string>
+    <string name="google_api_key" translatable="false">AIzaSyAzwAVBqBO_OH6orEJbfl5TAthQZUo7k9Y</string>
+    <string name="google_app_id" translatable="false">1:393913973555:android:c0308d05ecca46f959dc46</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAzwAVBqBO_OH6orEJbfl5TAthQZUo7k9Y</string>
+    <string name="google_storage_bucket" translatable="false">winzone-9235c.firebasestorage.app</string>
+    <string name="project_id" translatable="false">winzone-9235c</string>
+    <style name="EntryFeeButton">
+    <item name="android:layout_width">0dp</item>
+    <item name="android:layout_height">wrap_content</item>
+    <item name="android:layout_columnWeight">1</item>
+    <item name="android:textSize">16sp</item>
+    <item name="android:backgroundTint">@color/neon_blue</item>
+    <item name="android:textColor">@android:color/white</item>
+</style>
+    <style name="TextAppearance" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <style name="TextAppearance.CasinoHeader">
+        <item name="android:fontFamily">@font/casino_font</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/casino_gold</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Theme.WinZone" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/neon_blue</item>
+        <item name="colorSecondary">@color/casino_gold</item>
+        <item name="android:windowBackground">@color/background_dark</item>
+        <item name="android:fontFamily">@font/casino_font</item>
+    </style>
+</resources>

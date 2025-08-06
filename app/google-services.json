@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "393913973555",
+    "project_id": "winzone-9235c",
+    "storage_bucket": "winzone-9235c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:393913973555:android:c0308d05ecca46f959dc46",
+        "android_client_info": {
+          "package_name": "com.winzone.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzwAVBqBO_OH6orEJbfl5TAthQZUo7k9Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

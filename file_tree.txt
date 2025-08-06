@@ -1,0 +1,98 @@
+.
+├── app
+│   ├── build
+│   │   ├── generated
+│   │   │   ├── ap_generated_sources
+│   │   │   ├── data_binding_base_class_source_out
+│   │   │   └── res
+│   │   ├── gmpAppId.txt
+│   │   ├── intermediates
+│   │   │   ├── aar_metadata_check
+│   │   │   ├── annotation_processor_list
+│   │   │   ├── apk_ide_redirect_file
+│   │   │   ├── app_metadata
+│   │   │   ├── assets
+│   │   │   ├── compatible_screen_manifest
+│   │   │   ├── compile_and_runtime_not_namespaced_r_class_jar
+│   │   │   ├── compressed_assets
+│   │   │   ├── data_binding_base_class_log_artifact
+│   │   │   ├── data_binding_dependency_artifacts
+│   │   │   ├── data_binding_layout_info_type_merge
+│   │   │   ├── data_binding_layout_info_type_package
+│   │   │   ├── desugar_graph
+│   │   │   ├── dex
+│   │   │   ├── dex_archive_input_jar_hashes
+│   │   │   ├── dex_number_of_buckets_file
+│   │   │   ├── duplicate_classes_check
+│   │   │   ├── external_file_lib_dex_archives
+│   │   │   ├── external_libs_dex_archive
+│   │   │   ├── external_libs_dex_archive_with_artifact_transforms
+│   │   │   ├── global_synthetics_dex
+│   │   │   ├── global_synthetics_external_lib
+│   │   │   ├── global_synthetics_external_libs_artifact_transform
+│   │   │   ├── global_synthetics_file_lib
+│   │   │   ├── global_synthetics_mixed_scope
+│   │   │   ├── global_synthetics_project
+│   │   │   ├── global_synthetics_subproject
+│   │   │   ├── incremental
+│   │   │   ├── javac
+│   │   │   ├── local_only_symbol_list
+│   │   │   ├── manifest_merge_blame_file
+│   │   │   ├── merged_java_res
+│   │   │   ├── merged_jni_libs
+│   │   │   ├── merged_manifest
+│   │   │   ├── merged_manifests
+│   │   │   ├── merged_res
+│   │   │   ├── merged_res_blame_folder
+│   │   │   ├── merged_shaders
+│   │   │   ├── mixed_scope_dex_archive
+│   │   │   ├── navigation_json
+│   │   │   ├── packaged_manifests
+│   │   │   ├── packaged_res
+│   │   │   ├── processed_res
+│   │   │   ├── project_dex_archive
+│   │   │   ├── runtime_symbol_list
+│   │   │   ├── signing_config_versions
+│   │   │   ├── source_set_path_map
+│   │   │   ├── sub_project_dex_archive
+│   │   │   ├── symbol_list_with_package_name
+│   │   │   └── validate_signing_config
+│   │   ├── outputs
+│   │   │   ├── apk
+│   │   │   └── logs
+│   │   └── tmp
+│   │       └── compileDebugJavaWithJavac
+│   ├── build.gradle
+│   ├── google-services.json
+│   └── src
+│       └── main
+│           ├── AndroidManifest.xml
+│           ├── assets
+│           ├── java
+│           └── res
+├── build.gradle
+├── file_tree.txt
+├── firebase
+│   ├── database.rules.json
+│   └── users
+├── gradle
+│   ├── gradle
+│   │   └── wrapper
+│   │       ├── gradle-wrapper.jar
+│   │       └── gradle-wrapper.properties
+│   ├── gradlew
+│   ├── gradlew.bat
+│   └── wrapper
+│       ├── gradle-wrapper.jar
+│       └── gradle-wrapper.properties
+├── gradle.properties
+├── gradlew
+├── gradlew.bat
+├── java_pid561872.hprof
+├── local.properties
+├── settings.gradle
+├── structure.txt
+└── wrapper
+    └── gradle-wrapper.properties
+
+75 directories, 21 files

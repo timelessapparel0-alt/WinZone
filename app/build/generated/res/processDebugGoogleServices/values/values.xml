@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">393913973555</string>
+    <string name="google_api_key" translatable="false">AIzaSyAzwAVBqBO_OH6orEJbfl5TAthQZUo7k9Y</string>
+    <string name="google_app_id" translatable="false">1:393913973555:android:c0308d05ecca46f959dc46</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAzwAVBqBO_OH6orEJbfl5TAthQZUo7k9Y</string>
+    <string name="google_storage_bucket" translatable="false">winzone-9235c.firebasestorage.app</string>
+    <string name="project_id" translatable="false">winzone-9235c</string>
+</resources>

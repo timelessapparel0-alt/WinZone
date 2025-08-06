@@ -1,0 +1,286 @@
+[
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_otp.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_otp.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_login.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/anim_slide_up.xml.flat",
+        "source": "com.winzone.app-main-47:/anim/slide_up.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/raw_lose_sound.mp3.flat",
+        "source": "com.winzone.app-main-47:/raw/lose_sound.mp3"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_ic_notification.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/raw_countdown.mp3.flat",
+        "source": "com.winzone.app-main-47:/raw/countdown.mp3"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_main.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_fast_tap_game.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_fast_tap_game.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_spinner_wheel.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/spinner_wheel.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_spinner_highlight.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/spinner_highlight.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.winzone.app-main-47:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/font_casino_font.ttf.flat",
+        "source": "com.winzone.app-main-47:/font/casino_font.ttf"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_custom_button.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/custom_button.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_dialog_spinner_result.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/dialog_spinner_result.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_fasttap_result.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_fasttap_result.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_spinner_game.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_spinner_game.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_btn_glow.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/btn_glow.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_fasttap_game.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_fasttap_game.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/anim_button_bounce.xml.flat",
+        "source": "com.winzone.app-main-47:/anim/button_bounce.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/anim_slide_in_top.xml.flat",
+        "source": "com.winzone.app-main-47:/anim/slide_in_top.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/raw_lose.mp3.flat",
+        "source": "com.winzone.app-main-47:/raw/lose.mp3"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_phone_login.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_phone_login.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_dialog_fast_tap_result.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/dialog_fast_tap_result.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_withdraw.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_withdraw.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_token_generator.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_token_generator.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_signup.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_dialog_background.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/dialog_background.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_ic_ad_reward.png.flat",
+        "source": "com.winzone.app-main-47:/drawable/ic_ad_reward.png"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_bg_gradient.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/bg_gradient.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_dialog_spinner_entry.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/dialog_spinner_entry.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_buy_tokens.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_buy_tokens.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_fast_tap_lobby.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_fast_tap_lobby.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/font_roboto_medium.ttf.flat",
+        "source": "com.winzone.app-main-47:/font/roboto_medium.ttf"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_wallet.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_wallet.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_ic_video_play.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/ic_video_play.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/anim_bounce.xml.flat",
+        "source": "com.winzone.app-main-47:/anim/bounce.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_fasttap_lobby.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_fasttap_lobby.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/raw_tap.mp3.flat",
+        "source": "com.winzone.app-main-47:/raw/tap.mp3"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_ic_check_circle.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_game_menu.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_game_menu.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_fast_tap_result.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_fast_tap_result.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_bg_dialog_rounded.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/bg_dialog_rounded.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_layout_watch_ad_button.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/layout_watch_ad_button.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_otp_verification.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_otp_verification.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_fast_tap.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_fast_tap.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/mipmap_ic_launcher_round.png.flat",
+        "source": "com.winzone.app-main-47:/mipmap/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_spinner_pointer.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/spinner_pointer.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/raw_win_sound.mp3.flat",
+        "source": "com.winzone.app-main-47:/raw/win_sound.mp3"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_dialog_token_purchase_success.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/dialog_token_purchase_success.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/anim_spin_rotate.xml.flat",
+        "source": "com.winzone.app-main-47:/anim/spin_rotate.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/font_roboto.ttf.flat",
+        "source": "com.winzone.app-main-47:/font/roboto.ttf"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/anim_zoom_in.xml.flat",
+        "source": "com.winzone.app-main-47:/anim/zoom_in.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_card_background.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/card_background.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_token_bg.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/token_bg.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_spinner_indicator.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/spinner_indicator.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_gradient_bg.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/gradient_bg.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_dialog_matchmaking.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/dialog_matchmaking.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_neon_border.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/neon_border.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_activity_home.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/raw_win.mp3.flat",
+        "source": "com.winzone.app-main-47:/raw/win.mp3"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_ic_success.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/ic_success.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_rounded_button.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/rounded_button.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_ic_watch_ad.png.flat",
+        "source": "com.winzone.app-main-47:/drawable/ic_watch_ad.png"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/layout_dialog_watch_ad.xml.flat",
+        "source": "com.winzone.app-main-47:/layout/dialog_watch_ad.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/anim_glow_pulse.xml.flat",
+        "source": "com.winzone.app-main-47:/anim/glow_pulse.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/anim_glow.xml.flat",
+        "source": "com.winzone.app-main-47:/anim/glow.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_button_background.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/button_background.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/raw_start.mp3.flat",
+        "source": "com.winzone.app-main-47:/raw/start.mp3"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/anim_fade_in.xml.flat",
+        "source": "com.winzone.app-main-47:/anim/fade_in.xml"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/raw_end.mp3.flat",
+        "source": "com.winzone.app-main-47:/raw/end.mp3"
+    },
+    {
+        "merged": "com.winzone.app-merged_res-45:/drawable_bg_spinner.xml.flat",
+        "source": "com.winzone.app-main-47:/drawable/bg_spinner.xml"
+    }
+]

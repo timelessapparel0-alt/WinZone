@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/dialogSpinnerEntry"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/dialog_background"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/entryTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Choose Entry Fee"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_gravity="center_horizontal"
+        android:paddingBottom="16dp" />
+
+    <GridLayout
+        android:id="@+id/entryFeeGrid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:alignmentMode="alignMargins"
+        android:columnOrderPreserved="false"
+        android:rowCount="2"
+        android:useDefaultMargins="true">
+
+        <Button
+            android:id="@+id/btnEntry10"
+            style="@style/EntryFeeButton"
+            android:text="10" />
+
+        <Button
+            android:id="@+id/btnEntry100"
+            style="@style/EntryFeeButton"
+            android:text="100" />
+
+        <Button
+            android:id="@+id/btnEntry500"
+            style="@style/EntryFeeButton"
+            android:text="500" />
+
+        <Button
+            android:id="@+id/btnEntry1000"
+            style="@style/EntryFeeButton"
+            android:text="1000" />
+
+        <Button
+            android:id="@+id/btnEntry5000"
+            style="@style/EntryFeeButton"
+            android:text="5000" />
+
+        <Button
+            android:id="@+id/btnEntry10000"
+            style="@style/EntryFeeButton"
+            android:text="10000" />
+    </GridLayout>
+
+    <Button
+        android:id="@+id/btnCancelEntry"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cancel"
+        android:textColor="@android:color/white"
+        android:backgroundTint="@color/colorAccent"
+        android:layout_marginTop="20dp" />
+</LinearLayout>

@@ -1,0 +1,110 @@
+[
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_otp.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_otp.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_fast_tap_game.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_fast_tap_game.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_home.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_fast_tap.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_fast_tap.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_spinner_game.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_spinner_game.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_wallet.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_wallet.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_buy_tokens.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_buy_tokens.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/dialog_spinner_result.xml",
+        "source": "com.winzone.app-main-47:/layout/dialog_spinner_result.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_login.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_withdraw.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_withdraw.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_phone_login.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_phone_login.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_main.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_signup.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/layout_watch_ad_button.xml",
+        "source": "com.winzone.app-main-47:/layout/layout_watch_ad_button.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/dialog_matchmaking.xml",
+        "source": "com.winzone.app-main-47:/layout/dialog_matchmaking.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_fasttap_game.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_fasttap_game.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_game_menu.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_game_menu.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_fasttap_lobby.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_fasttap_lobby.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_token_generator.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_token_generator.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_fast_tap_lobby.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_fast_tap_lobby.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/dialog_watch_ad.xml",
+        "source": "com.winzone.app-main-47:/layout/dialog_watch_ad.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/dialog_fast_tap_result.xml",
+        "source": "com.winzone.app-main-47:/layout/dialog_fast_tap_result.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_fasttap_result.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_fasttap_result.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_otp_verification.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_otp_verification.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/dialog_spinner_entry.xml",
+        "source": "com.winzone.app-main-47:/layout/dialog_spinner_entry.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/dialog_token_purchase_success.xml",
+        "source": "com.winzone.app-main-47:/layout/dialog_token_purchase_success.xml"
+    },
+    {
+        "merged": "com.winzone.app-mergeDebugResources-44:/layout/activity_fast_tap_result.xml",
+        "source": "com.winzone.app-main-47:/layout/activity_fast_tap_result.xml"
+    }
+]
